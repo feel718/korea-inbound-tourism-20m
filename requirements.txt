@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+scipy
+matplotlib
+nbformat
+nbconvert
+ipykernel
+weasyprint
